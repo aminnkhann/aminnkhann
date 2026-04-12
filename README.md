@@ -80,8 +80,7 @@ I work with data pipelines, databases, and analytical tools — turning raw data
 
 ### 📫 Connect With Me
 
-[
-[
+[amin.data.eng@gmail.com][
 
 ***
 
