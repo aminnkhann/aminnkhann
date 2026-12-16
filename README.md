@@ -1,89 +1,34 @@
-<div align="center">
+# Amin Heidarkhanzadeh
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:01696f,100:0c4e54&height=180&section=header&text=Amin%20Heidarkhanzadeh&fontSize=36&fontColor=ffffff&fontAlignY=38&desc=Data%20Engineer%20%7C%20Hamburg%2C%20Germany&descAlignY=58&descColor=cedcd8" width="100%"/>
+**Business Development | Data Engineering | Business Intelligence**
 
-</div>
+Hamburg, Germany
 
-***
+I bring a business development background to technical projects that turn data into decisions. My focus is on building reliable data pipelines, making information accessible through APIs and dashboards, and connecting engineering choices to practical business questions.
 
-### 👋 About Me
+## Selected portfolio
 
-I'm a **Data Engineering student** at [DCI – Digital Career Institute](https://digitalcareerinstitute.org/) in Berlin, currently based in **Hamburg, Germany**.  
-I work with data pipelines, databases, and analytical tools — turning raw data into structured, meaningful insights.
+| Project | Business question and engineering approach |
+| --- | --- |
+| [AutoPulse DE — Showcase](https://github.com/aminnkhann/autopulse-de-showcase) | German vehicle market intelligence using official monthly KBA statistics: Python ingestion, PostgreSQL, Airflow, FastAPI and Power BI. Public architecture, report screenshots and a standalone example; the full implementation remains private. |
+| [PortPulse](https://github.com/aminnkhann/PortPulse) | Finnish port-call ETA analytics using live Portnet observations, deterministic synthetic data, PostgreSQL, dbt, Airflow and Metabase. Includes a separate simulated Kafka CDC workflow and documented verification. |
 
-> *"Small data skills today become big systems tomorrow."*
+## Technical focus
 
-***
+- **Data engineering:** Python, SQL, PostgreSQL, ETL/ELT, data validation and orchestration with Apache Airflow.
+- **Analytics and BI:** dbt, Power BI, Metabase, KPI design and business-facing reporting.
+- **Application and integration:** FastAPI, REST APIs and Kafka/Debezium (CDC demonstrations).
+- **Engineering practices:** Docker Compose, pytest, Git and GitHub Actions.
 
-### 🛠️ Tech Stack
+## Continuous learning
 
-**Languages & Query**
+- Data engineering training at DCI (Digital Career Institute).
+- Currently studying Forward Deployed Engineering (FDE) and agentic AI through an independent course and hands-on exercises, with an emphasis on connecting business needs to practical technical solutions.
 
+## Professional interests
 
+I am interested in roles at the intersection of data engineering, business intelligence, business development and applied AI, with a focus on understanding business needs and delivering measurable value through data.
 
+## Deutsch
 
-
-**Data Engineering & Pipelines**
-
-
-
-
-
-
-**Analytics & Visualization**
-
-
-
-
-
-**DevOps & Tools**
-
-
-
-
-
-
-***
-
-### 🎯 What I'm Currently Focused On
-
-- 🔧 Building **end-to-end data pipelines** with Dagster & PostgreSQL
-- 📊 Analyzing **financial data** using Python & Stata
-- 🗂️ Mastering advanced **Git workflows** — branches, pull requests, code review
-- 📊 Developing **Power BI dashboards** — PowerQuery → DAX → Visualization
-- 🤖 Automating workflows with **n8n** integrations
-
-***
-
-### 📈 GitHub Stats
-
-<div align="center">
-
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=amin-heidarkhanzadeh&show_icons=true&theme=vue&bg_color=f7f6f2&title_color=01696f&icon_color=01696f&text_color=28251d&border_color=dcd9d5&border_radius=10&hide_border=false" />
-&nbsp;
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=amin-heidarkhanzadeh&layout=compact&theme=vue&bg_color=f7f6f2&title_color=01696f&text_color=28251d&border_color=dcd9d5&border_radius=10" />
-
-</div>
-
-***
-
-### 💼 Areas of Interest
-
-| Domain | Focus |
-|--------|-------|
-| 📦 Data Engineering | Pipeline orchestration, ETL/ELT, data warehousing |
-| 📉 Financial Analytics | Econometrics, regression analysis, stock data |
-| 🚗 Automotive Market | Market research, data-driven industry analysis |
-| 📊 Power BI Development | Data pipeline through PowerQuery → DAX → Visualization |
-
-***
-
-### 📫 Connect With Me
-
-[amin.data.eng@gmail.com][
-
-***
-
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0c4e54,100:01696f&height=100&section=footer" width="100%"/>
-</div>
+Ich verbinde meine Erfahrung im Business Development mit Data Engineering und Business Intelligence. Mein Fokus liegt auf zuverlässigen Datenpipelines, verständlichen Analysen und datenbasierten Entscheidungen. Aktuell erweitere ich meine Kenntnisse im Bereich Forward Deployed Engineering und agentischer KI.
