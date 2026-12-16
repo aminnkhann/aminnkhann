@@ -1,8 +1,8 @@
-![Amin Heidarkhanzadeh — Business Development, Data Engineering and Business Intelligence; Hamburg, Germany](assets/portfolio-banner.svg)
+![Amin Heidarkhanzadeh, portrait in a teal frame — Business Development, Data Engineering and Business Intelligence; Hamburg, Germany](assets/portfolio-banner.svg)
 
 I bring a business development background to technical projects that turn data into decisions. My focus is on building reliable data pipelines, making information accessible through APIs and dashboards, and connecting engineering choices to practical business questions.
 
-## Selected projects
+## ![Selected projects](assets/section-projects.svg)
 
 | [**AutoPulse DE — Showcase**](https://github.com/aminnkhann/autopulse-de-showcase) | [**PortPulse**](https://github.com/aminnkhann/PortPulse) |
 | :--- | :--- |
@@ -13,22 +13,22 @@ I bring a business development background to technical projects that turn data i
 
 *AutoPulse is a public showcase; the complete implementation is private. The PortPulse preview depicts explicitly simulated data.*
 
-## Technical focus
+## ![Technical focus](assets/section-technical.svg)
 
 - **Data engineering:** Python, SQL, PostgreSQL, ETL/ELT, data validation and orchestration with Apache Airflow.
 - **Analytics and BI:** dbt, Power BI, Metabase, KPI design and business-facing reporting.
 - **Application and integration:** FastAPI, REST APIs and Kafka/Debezium (CDC demonstrations).
 - **Engineering practices:** Docker Compose, pytest, Git and GitHub Actions.
 
-## Continuing professional development
+## ![Continuing professional development](assets/section-learning.svg)
 
 - Data engineering training at DCI (Digital Career Institute).
 - Currently studying Forward Deployed Engineering (FDE) and agentic AI through an independent course and hands-on exercises, with an emphasis on connecting business needs to practical technical solutions.
 
-## Professional interests
+## ![Professional interests](assets/section-interests.svg)
 
 I am interested in roles at the intersection of data engineering, business intelligence, business development and applied AI, with a focus on understanding business needs and delivering measurable value through data.
 
-## Deutsch
+## ![Deutsch](assets/section-deutsch.svg)
 
 Ich verbinde meine Erfahrung im Business Development mit Data Engineering und Business Intelligence. Mein Fokus liegt auf zuverlässigen Datenpipelines, verständlichen Analysen und datenbasierten Entscheidungen. Aktuell erweitere ich meine Kenntnisse im Bereich Forward Deployed Engineering und agentischer KI.
